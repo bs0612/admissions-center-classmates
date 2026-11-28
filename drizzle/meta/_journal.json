@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795525011939,
+      "tag": "0000_real_franklin_richards",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795843810496,
+      "tag": "0001_ambiguous_butterfly",
+      "breakpoints": true
+    }
+  ]
+}

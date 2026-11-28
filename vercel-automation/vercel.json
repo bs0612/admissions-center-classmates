@@ -1,0 +1,4 @@
+{
+  "functions": { "api/outlook-cron.js": { "maxDuration": 60 } },
+  "crons": [{ "path": "/api/outlook-cron", "schedule": "*/15 * * * *" }]
+}
